@@ -1,6 +1,6 @@
-ICT Lab Portfolio 2026
+# ICT Lab Portfolio 2026
 
-Student Information
+## Student Information
 
 - Name: Tuba Naeem 
 - Roll Number: CE-80
@@ -8,17 +8,17 @@ Student Information
 - Course: Application of Information and Communication Technology (ICT)
 - Year: 2026
 
-About This Repository
+## About This Repository
 
 This repository contains my ICT lab assignments and practical work completed during the course. It is organized into different folders according to the software and programming tools used.
 
-Repository Structure
+## Repository Structure
 
-1. MS Word
+### 1. MS Word
 
 - Lab Task 1
 
-2. MS Excel
+### 2. MS Excel
 
 - Lab Task 2(i)
 - Lab Task 2(ii)
@@ -31,7 +31,7 @@ Repository Structure
 - Lab Task 5
 - Lab Task 6
 
-##Tools and Technologies Used
+## Tools and Technologies Used
 
 - Microsoft Word
 - Microsoft Excel
@@ -39,17 +39,17 @@ Repository Structure
 - Git
 - GitHub
 
-##Learning Objectives
+## Learning Objectives
 
 - Develop document creation and formatting skills.
 - Understand spreadsheet operations and data management.
 - Learn basic programming concepts using Snap.
 - Understand version control using Git and GitHub.
 
-##Purpose of This Repository
+## Purpose of This Repository
 
 The purpose of this portfolio is to maintain, organize, and showcase my practical work completed during ICT laboratory sessions.
 
-##Conclusion
+## Conclusion
 
 This portfolio represents my practical learning, skills, and progress throughout the ICT course.
